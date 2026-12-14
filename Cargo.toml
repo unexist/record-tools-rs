@@ -11,13 +11,13 @@ edition = "2024"
 exclude = ["/mise.toml", "/templates"]
 
 [dependencies]
-env_logger = "0.11.12"
+env_logger = "0.11.13"
 log = "0.4.35"
-clap = { version = "4.6.9", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 clap-config-file = "0.6.0"
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 config = "0.15.27"
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 time = { version = "0.3.55", features = ["formatting", "macros"] }
 slugify = "0.1.0"
 stdext = "0.3.3"
@@ -28,7 +28,7 @@ chrono = "0.4.45"
 tap = "1.0.1"
 
 # Optional
-asciidocr = { version = "0.1.14", optional = true }
+asciidocr = { version = "0.3.1", optional = true }
 reqwest = { version = "0.13.5", features = ["blocking"], optional = true }
 markdown = { version = "1.0.0", optional = true }
 
