@@ -10,7 +10,7 @@
 //!
 
 use anyhow::Result;
-use asciidocr::{backends::htmls::render_htmlbook, parser::Parser, scanner::Scanner};
+use asciidocr::{backends::htmlbook::render_htmlbook, parser::Parser, scanner::Scanner};
 use log::{debug, info};
 use std::env;
 
